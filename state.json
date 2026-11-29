@@ -2,7 +2,7 @@
   "ponteiros": {
     "story": 40,
     "reel": 42,
-    "carrossel": 41,
+    "carrossel": 42,
     "feed_b": 41,
     "feed_a": 41
   },
@@ -1236,6 +1236,12 @@
       "_ponteiro": 41,
       "tentativas": 1,
       "fb": "1677442373846137",
+      "_avancou": true
+    },
+    "2026-11-29-3": {
+      "_ponteiro": 41,
+      "tentativas": 1,
+      "fb": "1350815571452714_122124419355500726",
       "_avancou": true
     }
   }
