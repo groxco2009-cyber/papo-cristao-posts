@@ -4,7 +4,7 @@
     "reel": 43,
     "carrossel": 43,
     "feed_b": 43,
-    "feed_a": 42
+    "feed_a": 43
   },
   "postados": {
     "2026-10-19-5": {
@@ -1284,6 +1284,12 @@
       "_ponteiro": 41,
       "tentativas": 1,
       "fb": "1168766652292698",
+      "_avancou": true
+    },
+    "2026-12-01-1": {
+      "_ponteiro": 42,
+      "tentativas": 1,
+      "fb": "122124857967500726",
       "_avancou": true
     }
   }
