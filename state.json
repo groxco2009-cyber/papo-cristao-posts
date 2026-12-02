@@ -3,7 +3,7 @@
     "story": 43,
     "reel": 45,
     "carrossel": 45,
-    "feed_b": 44,
+    "feed_b": 45,
     "feed_a": 44
   },
   "postados": {
@@ -1332,6 +1332,12 @@
       "_ponteiro": 44,
       "tentativas": 1,
       "fb": "1350815571452714_122125164423500726",
+      "_avancou": true
+    },
+    "2026-12-02-4": {
+      "_ponteiro": 44,
+      "tentativas": 1,
+      "fb": "122125211535500726",
       "_avancou": true
     }
   }
