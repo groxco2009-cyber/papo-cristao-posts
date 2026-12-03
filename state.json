@@ -1357,6 +1357,10 @@
       "tentativas": 1,
       "fb": "1445350180781594",
       "_avancou": true
+    },
+    "2026-12-03-3": {
+      "_ponteiro": 45,
+      "tentativas": 1
     }
   }
 }
