@@ -1521,6 +1521,10 @@
     "2026-12-11-3": {
       "_ponteiro": 45,
       "tentativas": 3
+    },
+    "2026-12-11-4": {
+      "_ponteiro": 45,
+      "tentativas": 1
     }
   }
 }
