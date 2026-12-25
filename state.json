@@ -7,36 +7,6 @@
     "feed_a": 45
   },
   "postados": {
-    "2026-10-25-1": {
-      "_ponteiro": 5,
-      "tentativas": 1,
-      "fb": "122113322907500726",
-      "_avancou": true
-    },
-    "2026-10-25-2": {
-      "_ponteiro": 6,
-      "tentativas": 1,
-      "fb": "1596822015794426",
-      "_avancou": true
-    },
-    "2026-10-25-3": {
-      "_ponteiro": 6,
-      "tentativas": 1,
-      "fb": "1350815571452714_122113412391500726",
-      "_avancou": true
-    },
-    "2026-10-25-4": {
-      "_ponteiro": 6,
-      "tentativas": 1,
-      "fb": "122113483701500726",
-      "_avancou": true
-    },
-    "2026-10-25-5": {
-      "_ponteiro": 6,
-      "tentativas": 1,
-      "fb": "1456802473250260",
-      "_avancou": true
-    },
     "2026-10-26-1": {
       "_ponteiro": 6,
       "tentativas": 1,
@@ -1614,6 +1584,10 @@
     "2026-12-24-5": {
       "_ponteiro": 44,
       "tentativas": 3
+    },
+    "2026-12-25-1": {
+      "_ponteiro": 45,
+      "tentativas": 1
     }
   }
 }
