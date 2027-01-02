@@ -1508,6 +1508,10 @@
     "2027-01-02-1": {
       "_ponteiro": 45,
       "tentativas": 3
+    },
+    "2027-01-02-2": {
+      "_ponteiro": 46,
+      "tentativas": 1
     }
   }
 }
